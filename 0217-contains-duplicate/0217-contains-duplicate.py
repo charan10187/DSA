@@ -5,6 +5,6 @@ class Solution:
         #         return True
         # return False
 
-        if len(set(nums))==len(nums):
-            return False
-        return True
+        if len(set(nums))!=len(nums):
+            return True
+        return False
