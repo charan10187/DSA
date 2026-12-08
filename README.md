@@ -122,3 +122,11 @@ If you'd like, I can next:
 - Add badges and a sample directory structure.
 
 Which would you like me to do next?
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Database
+|  |
+| ------- |
+| [0595-big-countries](https://github.com/charan10187/Leetcode-practice/tree/master/0595-big-countries) |
+<!---LeetCode Topics End-->
